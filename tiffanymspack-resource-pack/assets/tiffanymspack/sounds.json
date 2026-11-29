@@ -1,0 +1,10 @@
+{
+  "music_disc.a_little_akward": {
+    "sounds": [
+      {
+        "name": "tiffanymspack:music_disc/a_little_akward",
+        "stream": true
+      }
+    ]
+  }
+}

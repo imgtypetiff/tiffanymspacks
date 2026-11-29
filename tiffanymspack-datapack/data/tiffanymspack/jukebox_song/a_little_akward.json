@@ -1,0 +1,11 @@
+{
+  "sound_event": {
+    "sound_id": "tiffanymspack:music_disc.a_little_akward",
+    "range": 64
+  },
+  "description": {
+    "text": "tiffany - A Little Akward"
+  },
+  "length_in_seconds": 50,
+  "comparator_output": 1
+}
